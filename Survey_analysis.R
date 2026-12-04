@@ -6,7 +6,7 @@
 #' ---
 
 # Load data (the file sits in the same folder as this script; set the working directory to that folder)
-setwd("/Users/annagrether/Library/Mobile Documents/com~apple~CloudDocs/ETH /Master /Master thesis/Survey/survey_files_for_repo")
+setwd("path/to/this/folder")
 survey_data <- read.csv("survey_analysis_shareable.csv", check.names = FALSE)
 
 # Overview: Print all questions in the console
