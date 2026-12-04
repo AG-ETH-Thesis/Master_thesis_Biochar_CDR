@@ -16,4 +16,4 @@ Put `Survey_analysis.R` and `survey_analysis_shareable.csv` in one folder, set t
 
 The shareable file keeps all 95 survey columns in their original positions. The 42 columns that could point to a project (country, feedstock, registry, respondent's years of experience, project start year, capital raised, financing sources, motivations as a combined answer, submission time and all free-text answers) are empty and headed "[removed]". Respondents are numbered R01 to R45, and the free-text answer to the stage question is recorded as "Other". Every hypothesis test runs on this file.
 
-Project details (country, registry, start year, capital raised) are withheld because they could identify participating projects. They are available from the author on reasonable request for research purposes, within the terms of participants' consent.
+Project details (country, registry, start year, capital raised) are withheld because they could identify participating projects. 
