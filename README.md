@@ -10,7 +10,7 @@ R code and shareable survey data for the master's thesis "Mapping Biochar Carbon
 
 ## Running the analysis
 
-Put `Survey_analysis.R` and `survey_analysis_shareable.csv` in one folder, set the working directory to it, and run the script. It needs the R packages effectsize, coin, ggplot2, tidyr and knitr.
+Put `Survey_analysis.R` and `survey_analysis_shareable.csv` in one folder, set the working directory to it, and run the script. It needs the R packages effectsize, coin, ggplot2, tidyr, knitr and flextable.
 
 ## Data availability
 
