@@ -268,6 +268,24 @@ set.seed(1001)
 wilcox_test(bar_profile ~ stage_group, data = data_clean, distribution = approximate(nresample = 10000))
 # Matches normal test, so the conclusion holds 
 
+## H1 robustness check: other ways of grouping the stages
+# (A) Two groups, split at validation instead of at the first credits
+data_clean$stage_valid <- ifelse(data_clean$stage %in% c("Under verification", "Issuing carbon removal credits (active)"), "after", "before")
+data_clean$stage_valid <- factor(data_clean$stage_valid, levels = c("before", "after"))
+table(data_clean$stage_valid)
+wilcox.test(bar_profile ~ stage_valid, data = data_clean, exact = FALSE)
+rank_biserial(bar_profile ~ stage_valid, data = data_clean)
+
+# (B) Three groups
+data_clean$stage3 <- "listed or registered"
+data_clean$stage3[data_clean$stage == "Under verification"] <- "under verification"
+data_clean$stage3[data_clean$stage == "Issuing carbon removal credits (active)"] <- "issuing credits"
+data_clean$stage3 <- factor(data_clean$stage3, levels = c("listed or registered", "under verification", "issuing credits"))
+table(data_clean$stage3)
+tapply(data_clean$bar_profile, data_clean$stage3, median)
+kruskal.test(bar_profile ~ stage3, data = data_clean)
+rank_epsilon_squared(bar_profile ~ stage3, data = data_clean)
+
 #' *H2: The greater the perceived uncertainty around receiving carbon-credit revenue, the more developers emphasize revenue stacking as necessary for financing.*
 
 ## Data preparations
