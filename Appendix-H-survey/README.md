@@ -4,13 +4,13 @@ R code and shareable survey data for the master's thesis "Mapping Biochar Carbon
 
 ## Files
 
-- `Survey_analysis.R`: the survey analysis (sample description, barrier ranking, tests of H1 to H4).
+- Survey_analysis.R: the code for Figures 1–3 and Tables 2 and D3 (overview of the project database, sample description,       barrier ranking, tests of H1 to H4).
 - `survey_analysis_shareable.csv`: the survey answers with every detail that could identify a project removed.
 - `make_shareable_survey_file.R`: makes the shareable file from the full de-identified survey file.
 
 ## Running the analysis
 
-Put `Survey_analysis.R` and `survey_analysis_shareable.csv` in one folder, set the working directory to it, and run the script. It needs the R packages effectsize, coin, ggplot2, tidyr, knitr and flextable.
+Put Survey_analysis.R, survey_analysis_shareable.csv and BCR_project_database_2026-06-30.xlsx (in the folder Appendix-C-project-database) in one folder, set the working directory to it, and run the script. It needs the R packages effectsize, coin, ggplot2, tidyr, knitr, flextable, scales, readxl, dplyr, sf, rnaturalearth, rnaturalearthdata, maps and patchwork.
 
 ## Data availability
 
