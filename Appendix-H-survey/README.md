@@ -4,7 +4,7 @@ R code and shareable survey data for the master's thesis "Mapping Biochar Carbon
 
 ## Files
 
-- Survey_analysis.R: the code for Figures 1–3 and Tables 2 and D3 (overview of the project database, sample description,       barrier ranking, tests of H1 to H4).
+- `survey_analysis.R`: the code for Figures 1–3 and Tables 2 and D3 (overview of the project database, sample description,       barrier ranking, tests of H1 to H4).
 - `survey_analysis_shareable.csv`: the survey answers with every detail that could identify a project removed.
 - `make_shareable_survey_file.R`: makes the shareable file from the full de-identified survey file.
 
